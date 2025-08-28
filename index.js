@@ -7,6 +7,7 @@ import userRouter from './routes/user.js'
 import articleRouter from './routes/article.js'
 import favoritesRouter from './routes/favorites.js'
 import commentRoutes from "./routes/Comment.js";
+import markerRoute from "./routes/marker.js";
 
 
 
@@ -39,6 +40,7 @@ app.use('/user', userRouter)
 app.use('/article', articleRouter)
 app.use('/favorites', favoritesRouter)
 app.use("/articles", commentRoutes);
+app.use("/markers", markerRoute);
 
 // 處理未定義的路由
 app.all(/.*/, (req, res) => {
